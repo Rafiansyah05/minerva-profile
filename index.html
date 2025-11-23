@@ -28,18 +28,39 @@
           <a href="#aboutus" class="nav-link hover:text-blue-400" data-i18n="aboutus">About Us</a>
         </div>
 
-        <!-- Language Dropdown -->
-        <div class="relative">
+        <!-- Language + Hamburger -->
+        <div class="flex items-center gap-4 relative">
+          <!-- Language Button -->
           <button id="langBtn" class="flex items-center gap-2">
             <img id="langFlag" src="https://flagcdn.com/w20/gb.png" class="w-6 h-4" />
           </button>
+
           <div id="langMenu" class="hidden absolute right-0 mt-2 bg-[#10192e] border border-white/10 rounded-lg shadow-lg w-36">
             <button class="flex items-center gap-2 px-4 py-2 hover:bg-white/10 w-full"><img src="https://flagcdn.com/w20/id.png" class="w-6 h-4" /> Indonesia</button>
             <button class="flex items-center gap-2 px-4 py-2 hover:bg-white/10 w-full"><img src="https://flagcdn.com/w20/gb.png" class="w-6 h-4" /> English</button>
           </div>
+
+          <!-- Hamburger Button (Mobile) -->
+          <button id="menuBtn" class="md:hidden text-white text-2xl">
+            <i class="fa-solid fa-bars"></i>
+          </button>
         </div>
       </div>
     </nav>
+
+    <!-- Mobile Sidebar -->
+    <div id="mobileMenu" class="fixed top-0 right-[-260px] w-60 h-full bg-[#0c1220] shadow-xl z-50 transition-all duration-300 p-6">
+      <button id="closeMenu" class="text-white text-2xl mb-6">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="flex flex-col gap-4 text-sm">
+        <a href="#home" class="hover:text-blue-400">Home</a>
+        <a href="#product" class="hover:text-blue-400">Product</a>
+        <a href="#Portfolio" class="hover:text-blue-400">Portfolio</a>
+        <a href="#aboutus" class="hover:text-blue-400">About Us</a>
+      </div>
+    </div>
 
     <!-- Hero Section -->
     <section id="home" class="relative h-screen w-full flex items-center justify-center text-center overflow-hidden scroll-mt-40">

@@ -171,3 +171,22 @@ function applyLanguage(lang) {
   const flag = document.getElementById('langFlag');
   flag.src = lang === 'id' ? 'https://flagcdn.com/w20/id.png' : 'https://flagcdn.com/w20/gb.png';
 }
+
+const menuBtn = document.getElementById('menuBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+const closeMenu = document.getElementById('closeMenu');
+
+menuBtn.addEventListener('click', () => {
+  mobileMenu.style.right = '0';
+});
+
+closeMenu.addEventListener('click', () => {
+  mobileMenu.style.right = '-260px';
+});
+
+// Tutup sidebar kalau klik link
+document.querySelectorAll('#mobileMenu a').forEach((link) => {
+  link.addEventListener('click', () => {
+    mobileMenu.style.right = '-260px';
+  });
+});

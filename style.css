@@ -1,0 +1,45 @@
+/* ====== FONT ====== */
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ====== NAV LINK UNDERLINE ANIMATION ====== */
+.nav-link {
+  position: relative;
+  padding-bottom: 4px;
+  transition: color 0.3s ease;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background: #3b82f6;
+  transition: width 0.3s ease;
+}
+
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* Active link color */
+.nav-link.active {
+  color: #3b82f6;
+  font-weight: 600;
+}
+
+/* ====== NAVBAR SHRINK EFFECT ====== */
+.navbar {
+  transition: padding 0.3s, background 0.3s, box-shadow 0.3s;
+}
+
+.navbar.shrink {
+  padding-top: 10px !important;
+  padding-bottom: 10px !important;
+  background: rgba(12, 18, 32, 0.9) !important;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+}

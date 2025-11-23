@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minerva Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="images/logo-atas.png" />
+  </head>
+  <body class="bg-[#0c1220] text-white relative">
+    <!-- Navbar -->
+    <nav class="navbar fixed top-0 left-0 w-full z-50 backdrop-blur bg-[#0c1220] border-white/10">
+      <div class="max-w-7xl mx-auto px-6 py-6 flex justify-between items-center">
+        <!-- Logo -->
+        <div class="flex items-center gap-2">
+          <img src="images/logo-minerva.png" class="w-20" />
+        </div>
+
+        <!-- Nav Links -->
+        <div class="hidden md:flex gap-8 text-sm">
+          <a href="#home" class="nav-link hover:text-blue-400" data-i18n="home">Home</a>
+          <a href="#product" class="nav-link hover:text-blue-400" data-i18n="product">Product</a>
+          <a href="#Portfolio" class="nav-link hover:text-blue-400" data-i18n="portfolio">Portfolio</a>
+          <a href="#aboutus" class="nav-link hover:text-blue-400" data-i18n="aboutus">About Us</a>
+        </div>
+
+        <!-- Language Dropdown -->
+        <div class="relative">
+          <button id="langBtn" class="flex items-center gap-2">
+            <img id="langFlag" src="https://flagcdn.com/w20/gb.png" class="w-6 h-4" />
+          </button>
+          <div id="langMenu" class="hidden absolute right-0 mt-2 bg-[#10192e] border border-white/10 rounded-lg shadow-lg w-36">
+            <button class="flex items-center gap-2 px-4 py-2 hover:bg-white/10 w-full"><img src="https://flagcdn.com/w20/id.png" class="w-6 h-4" /> Indonesia</button>
+            <button class="flex items-center gap-2 px-4 py-2 hover:bg-white/10 w-full"><img src="https://flagcdn.com/w20/gb.png" class="w-6 h-4" /> English</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen w-full flex items-center justify-center text-center overflow-hidden scroll-mt-40">
+      <!-- Background Video -->
+      <video autoplay muted loop class="absolute inset-0 w-full h-full object-cover opacity-40">
+        <source src="videos/video-dashboard.mp4" type="video/mp4" />
+      </video>
+
+      <!-- Gradient Top -->
+      <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-b from-[#0c1220] to-transparent pointer-events-none"></div>
+      <!-- Gradient Bottom -->
+      <div class="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-[#0c1220] to-transparent pointer-events-none"></div>
+
+      <div class="relative z-10 max-w-2xl px-6">
+        <h1 id="heroTitle" class="text-4xl md:text-5xl font-bold mb-4">Digital Twin</h1>
+        <p id="heroSub" class="text-gray-300 mb-6">Real-Time Digital Twin AI Optimization for <br />Sustainable Manufacturing</p>
+        <a
+          id="contactBtn"
+          href="https://wa.me/6282217257007?text=Halo%20tim%20MINERVA,%0A%0ASaya%20ingin%20bertanya%20atau%20berdiskusi%20lebih%20lanjut%20terkait%20proyek%20MINERVA.%20Apakah%20bisa%20dijadwalkan%20meeting%20atau%20diberikan%20informasi%20lebih%20lanjut%3F%0A%0ATerima%20kasih."
+          target="_blank"
+          class="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-lg text-white font-medium inline-block"
+        >
+          Contact Now
+        </a>
+      </div>
+    </section>
+
+    <!-- Product Section -->
+    <section id="product" class="relative py-24 bg-[#0c1220] text-white scroll-mt-40">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 id="productTitle" class="text-3xl font-semibold mb-12 text-center">Product</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div class="bg-[#10192e] p-6 rounded-xl shadow-lg hover:scale-105 transition transform duration-300">
+            <img src="images/icon1.png" class="w-24 mb-4" />
+            <h3 id="p1Title" class="font-semibold text-lg mb-2">Interactive Digital Twin Dashboard</h3>
+            <p class="text-gray-300 text-sm">Lorem ipsum is simply dummy text of the printing industry.</p>
+          </div>
+
+          <div class="bg-[#10192e] p-6 rounded-xl shadow-lg hover:scale-105 transition transform duration-300">
+            <img src="images/icon2.png" class="w-24 mb-4" />
+            <h3 id="p2Title" class="font-semibold text-lg mb-2">AI Energy Optimization & Simulation</h3>
+            <p class="text-gray-300 text-sm">Lorem ipsum is simply dummy text of the printing industry.</p>
+          </div>
+
+          <div class="bg-[#10192e] p-6 rounded-xl shadow-lg hover:scale-105 transition transform duration-300">
+            <img src="images/icon3.png" class="w-24 mb-4" />
+            <h3 id="p3Title" class="font-semibold text-lg mb-2">Predictive & Prescriptive Analysis</h3>
+            <p class="text-gray-300 text-sm">Lorem ipsum is simply dummy text of the printing industry.</p>
+          </div>
+
+          <div class="bg-[#10192e] p-6 rounded-xl shadow-lg hover:scale-105 transition transform duration-300">
+            <img src="images/icon4.png" class="w-24 mb-4" />
+            <h3 id="p4Title" class="font-semibold text-lg mb-2">Ask AI Agent for Quick Insight</h3>
+            <p class="text-gray-300 text-sm">Lorem ipsum is simply dummy text of the printing industry.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transition Video Section -->
+    <section class="relative h-[80vh] w-full overflow-hidden">
+      <video autoplay muted loop class="absolute inset-0 w-full h-full object-cover opacity-60">
+        <source src="videos/video-2.mp4" type="video/mp4" />
+      </video>
+
+      <div class="absolute top-0 left-0 w-full h-40 bg-gradient-to-b from-[#0c1220] to-transparent"></div>
+      <div class="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#0c1220] to-transparent"></div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="Portfolio" class="relative scroll-mt-40" style="background-color: rgba(240, 248, 255, 0); margin-top: -200px">
+      <div class="max-w-7xl mx-auto px-6 text-center">
+        <h2 id="portfolioTitle" class="text-3xl font-semibold mb-12">Portfolio</h2>
+
+        <div class="bg-[#10192e] rounded-xl p-6 md:p-10 grid grid-cols-1 md:grid-cols-2 gap-8 shadow-xl">
+          <img src="images/portofolio1.png" class="rounded-lg shadow-lg" />
+
+          <div class="text-left flex flex-col justify-between">
+            <div>
+              <h3 class="text-xl font-semibold mb-4">1st Winner Hackathon</h3>
+              <p id="portfolioDesc" class="text-gray-300 text-sm leading-relaxed" style="font-size: 16px">
+                MINERVA won 1st place in the 2025 Hackathon organized by Ericsson, Qualcomm, Komdigi, and the Ministry of Industry with a focus on 5G and AI technology. The Future of Tech team won the competition through its AI-Powered
+                Optimization Digital Twin solution. MINERVA is able to address industrial challenges such as high operational costs, manual processes, monitoring delays, and energy waste. With a real-time Digital Twin, predictive AI, and
+                smart energy intelligence, MINERVA delivers more efficient, intelligent, and sustainable operations..
+              </p>
+            </div>
+
+            <a id="buttonPortfolio" href="" target="_blank" class="mt-6 bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-lg text-white font-medium w-fit">See More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="aboutus" class="relative bg-[#0c1220] text-white mt-24 scroll-mt-40 mb-16">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 id="aboutTitle" class="text-3xl font-semibold text-center mb-16">About Us</h2>
+
+        <!-- Visi & Misi -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 relative">
+          <!-- Garis tengah -->
+          <div class="hidden md:block absolute left-1/2 top-0 h-full w-px bg-white/20"></div>
+
+          <!-- Visi -->
+          <div>
+            <h3 id="visiTitle" class="text-xl font-semibold mb-4 text-blue-400">Vision</h3>
+            <p class="text-gray-300 leading-relaxed">
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a
+              type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.
+            </p>
+          </div>
+
+          <!-- Misi -->
+          <div>
+            <h3 id="misiTitle" class="text-xl font-semibold mb-4 text-blue-400">Mission</h3>
+            <p class="text-gray-300 leading-relaxed">
+              Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a
+              type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.
+            </p>
+          </div>
+        </div>
+
+        <!-- Team Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 mt-20">
+          <!-- Card 1 -->
+          <div class="bg-[#10192e] rounded-xl p-4 shadow-lg">
+            <img src="images/adrian.png" class="w-full h-340 object-cover rounded-lg mb-4" />
+            <div class="text-center mt-8">
+              <h4 class="font-semibold text-lg">Adrian Putra Pratama B</h4>
+              <p class="text-gray-400 text-sm">CEO</p>
+              <div class="flex justify-center gap-4 mt-4">
+                <a href="https://www.instagram.com/adrian__glazer/" target="_blank" class="text-gray-400 hover:text-white transition">
+                  <i class="fa-brands fa-instagram text-xl"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/adrian-putra-pratama-badjideh/" target="_blank" class="text-gray-400 hover:text-white transition">
+                  <i class="fa-brands fa-linkedin text-xl"></i>
+                </a>
+              </div>
+              <div class="mt-8 mx-auto w-24 h-[2px] bg-[#3D475A] rounded-full"></div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="bg-[#10192e] rounded-xl p-4 shadow-lg">
+            <img src="images/dhafin.png" class="w-full h-340 object-cover rounded-lg mb-4" />
+            <div class="text-center mt-8">
+              <h4 class="font-semibold text-lg">Dhafin Rizki D</h4>
+              <p class="text-gray-400 text-sm">COO</p>
+              <div class="flex justify-center gap-4 mt-4">
+                <a href="https://www.instagram.com/dhafinr/" target="_blank" class="text-gray-400 hover:text-white transition">
+                  <i class="fa-brands fa-instagram text-xl"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/dhafinr/" target="_blank" class="text-gray-400 hover:text-white transition">
+                  <i class="fa-brands fa-linkedin text-xl"></i>
+                </a>
+              </div>
+              <div class="mt-8 mx-auto w-24 h-[2px] bg-[#3D475A] rounded-full"></div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="bg-[#10192e] rounded-xl p-4 shadow-lg">
+            <img src="images/resan.png" class="w-full h-340 object-cover rounded-lg mb-4" />
+            <div class="text-center mt-8">
+              <h4 class="font-semibold text-lg">Resan So</h4>
+              <p class="text-gray-400 text-sm">CTO</p>
+              <div class="flex justify-center gap-4 mt-4">
+                <a href="https://www.instagram.com/sanzoo.9/" target="_blank" class="text-gray-400 hover:text-white transition">
+                  <i class="fa-brands fa-instagram text-xl"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/resan-so-8528102b7/" target="_blank" class="text-gray-400 hover:text-white transition">
+                  <i class="fa-brands fa-linkedin text-xl"></i>
+                </a>
+              </div>
+              <div class="mt-8 mx-auto w-24 h-[2px] bg-[#3D475A] rounded-full"></div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="bg-[#10192e] rounded-xl p-4 shadow-lg">
+            <img src="images/rafi.png" class="w-full h-340 object-cover rounded-lg mb-4" />
+            <div class="text-center mt-8">
+              <h4 class="font-semibold text-lg">Ahmad Rafiansyah</h4>
+              <p class="text-gray-400 text-sm">LEAD DESIGN</p>
+              <div class="flex justify-center gap-4 mt-4">
+                <a href="https://www.instagram.com/rafiansya__/" target="_blank" class="text-gray-400 hover:text-white transition">
+                  <i class="fa-brands fa-instagram text-xl"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/ahmad-rafiansyah-08939637a/" target="_blank" class="text-gray-400 hover:text-white transition">
+                  <i class="fa-brands fa-linkedin text-xl"></i>
+                </a>
+              </div>
+              <div class="mt-8 mx-auto w-24 h-[2px] bg-[#3D475A] rounded-full"></div>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-gray-300 leading-relaxed text-center mt-16">
+          Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type
+          specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.
+        </p>
+      </div>
+    </section>
+
+    <footer class="text-white pt-10 pb-5 mt-24" style="background-color: #151b29">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-10">
+        <!-- Logo + Deskripsi -->
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <img src="images/logo-minerva.png" class="w-40" />
+          </div>
+
+          <p class="text-gray-300 text-sm leading-relaxed mb-5 mt-10">
+            Real-Time Digital Twin AI Optimization for<br />
+            Sustainable Manufacturing
+          </p>
+
+          <a href="https://minerva-ericsson.vercel.app/" target="_blank">
+            <button id="TryOur" class="bg-blue-600 hover:bg-blue-700 text-white mt-10 px-4 py-2 rounded-md text-sm">Try Our Product</button>
+          </a>
+        </div>
+
+        <!-- Garis Vertikal -->
+        <div class="flex justify-center">
+          <div class="border-l border-gray-600 h-full opacity-70"></div>
+        </div>
+
+        <!-- Menu + Contact -->
+        <div class="grid grid-cols-2">
+          <!-- Menu -->
+          <div>
+            <h4 class="font-semibold mb-4">Event Links</h4>
+            <ul class="space-y-2 text-gray-300 text-sm">
+              <li><a id="homeFooter" href="#home" class="hover:text-blue-400 transition">Home</a></li>
+              <li><a id="productFooter" href="#product" class="hover:text-blue-400 transition">Product</a></li>
+              <li><a id="portfolioFooter" href="#Portfolio" class="hover:text-blue-400 transition">Portfolio</a></li>
+              <li><a id="aboutusFooter" href="#aboutus" class="hover:text-blue-400 transition">About Us</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div>
+            <h4 class="font-semibold mb-4">Contact</h4>
+            <ul class="space-y-2 text-gray-300 text-sm">
+              <li>+62 822-1725-7007 (dhafin)</li>
+              <li>minerva@gmail.com</li>
+              <li>
+                Bandung, Jawa Barat,<br />
+                Indonesia
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="text-center text-gray-400 text-xs mt-10 border-t border-gray-700 pt-4">© Develop by MINERVA Team. 2025</div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
